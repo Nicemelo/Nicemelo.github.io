@@ -4,13 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Дикая Тропа — походы в горы, к озёрам и активный отдых в хорошей компании.">
-    <meta name="theme-color" content="#173b2d">
     <title>Дикая Тропа — туристический клуб</title>
-
-    <!-- Шрифт Montserrat из Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
@@ -24,9 +18,9 @@
 
         <div class="container hero__container">
             <nav class="site-nav" aria-label="Главная навигация">
+                <!-- Логотип в одну строку -->
                 <a class="brand" href="#top" aria-label="Дикая Тропа — на главную">
-                    <span class="brand__mark" aria-hidden="true">△</span>
-                    <span class="brand__text">ДИКАЯ<span>ТРОПА</span></span>
+                    <span class="brand__text">ДИКАЯ ТРОПА</span>
                 </a>
 
                 <button class="menu-toggle" type="button" aria-label="Открыть меню"
@@ -50,7 +44,7 @@
                     </li>
                     <li><a class="nav-link" href="#gallery">Галерея</a></li>
                     <li><a class="nav-link" href="#journey">Как это работает</a></li>
-                    <li><a class="nav-link nav-link--contact" href="#contact">Связаться</a></li>
+                    <li><a class="nav-link" href="#contact">Связаться</a></li>
                 </ul>
             </nav>
 
@@ -64,6 +58,7 @@
                 </div>
             </div>
 
+            <!-- ВОЗВРАЩАЕМ ТЕКСТ ВНИЗУ ШАПКИ -->
             <div class="hero__bottom" aria-label="Информация о клубе">
                 <p><span class="hero__bottom-number">01</span> Маленькие группы</p>
                 <p><span class="hero__bottom-number">02</span> Продуманные маршруты</p>
@@ -73,7 +68,7 @@
     </header>
 
     <main>
-        <!-- Преимущества туристического клуба -->
+        <!-- Преимущества -->
         <section class="section about-section" id="about">
             <div class="container">
                 <div class="section-heading section-heading--split">
@@ -104,23 +99,22 @@
             </div>
         </section>
 
-        <!-- Популярные маршруты -->
+        <!-- Маршруты -->
         <section class="section routes-section" id="routes">
             <div class="container">
                 <div class="section-heading">
                     <p class="eyebrow">ВЫБЕРИ СВОЁ ПРИКЛЮЧЕНИЕ</p>
                     <h2>Популярные <span>маршруты</span></h2>
-                    <p class="section-intro">Каждый маршрут — это новый пейзаж, свежий воздух и повод отключить уведомления.</p>
                 </div>
 
                 <div class="routes-grid">
                     <article class="route-card">
                         <div class="route-card__image-wrap">
-                            <img src="1.jpeg" alt="Горное озеро в окружении зелёных склонов" loading="lazy">
+                            <img src="1.jpeg" alt="Горное озеро" loading="lazy">
                             <span class="route-card__tag">На один день</span>
                         </div>
                         <div class="route-card__body">
-                            <p class="route-card__meta">◷ 5–6 часов <span>•</span> Лёгкий уровень</p>
+                            <p class="route-card__meta">◷ 5–6 часов • Лёгкий уровень</p>
                             <h3>Тропа к синему озеру</h3>
                             <p>Спокойный маршрут с красивыми остановками для фото и отдыха у воды.</p>
                             <a class="text-link" href="#contact">Узнать подробности</a>
@@ -129,11 +123,11 @@
 
                     <article class="route-card">
                         <div class="route-card__image-wrap">
-                            <img src="2.jpeg" alt="Высокие горные вершины на фоне неба" loading="lazy">
+                            <img src="2.jpeg" alt="Горные вершины" loading="lazy">
                             <span class="route-card__tag">На выходные</span>
                         </div>
                         <div class="route-card__body">
-                            <p class="route-card__meta">◷ 2 дня <span>•</span> Средний уровень</p>
+                            <p class="route-card__meta">◷ 2 дня • Средний уровень</p>
                             <h3>Выше облаков</h3>
                             <p>Ночёвка на природе, рассвет в горах и панорамы, ради которых стоит идти.</p>
                             <a class="text-link" href="#contact">Узнать подробности</a>
@@ -142,11 +136,11 @@
 
                     <article class="route-card">
                         <div class="route-card__image-wrap">
-                            <img src="3.jpeg" alt="Водопад среди скал и зелёного леса" loading="lazy">
+                            <img src="3.jpeg" alt="Водопад" loading="lazy">
                             <span class="route-card__tag">Активный день</span>
                         </div>
                         <div class="route-card__body">
-                            <p class="route-card__meta">◷ 7 часов <span>•</span> Средний уровень</p>
+                            <p class="route-card__meta">◷ 7 часов • Средний уровень</p>
                             <h3>Лес, скалы и водопад</h3>
                             <p>Чуть больше движения, лесные тропы и прохладный воздух у водопада.</p>
                             <a class="text-link" href="#contact">Узнать подробности</a>
@@ -156,7 +150,7 @@
             </div>
         </section>
 
-        <!-- Галерея из восьми изображений -->
+        <!-- Галерея -->
         <section class="section gallery-section" id="gallery">
             <div class="container">
                 <div class="section-heading section-heading--split">
@@ -164,60 +158,27 @@
                         <p class="eyebrow">КРАСИВО ТАМ, ГДЕ МЫ ИДЁМ</p>
                         <h2>Вдохновение <span>для пути</span></h2>
                     </div>
-                    <p class="section-intro">Немного видов из мира, в котором утро начинается с гор, а лучший сигнал — шум реки.</p>
                 </div>
 
                 <div class="gallery-slider" aria-label="Галерея пейзажей">
                     <div class="gallery-slider__toolbar">
                         <p>Моменты, ради которых стоит идти</p>
                         <div class="gallery-slider__arrows">
-                            <button class="slider-arrow slider-arrow--prev" type="button" aria-label="Предыдущее изображение">
-                                <svg viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M15 18l-6-6 6-6"></path>
-                                </svg>
-                            </button>
-                            <button class="slider-arrow slider-arrow--next" type="button" aria-label="Следующее изображение">
-                                <svg viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M9 18l6-6-6-6"></path>
-                                </svg>
-                            </button>
+                            <button class="slider-arrow slider-arrow--prev" type="button" aria-label="Назад">←</button>
+                            <button class="slider-arrow slider-arrow--next" type="button" aria-label="Вперед">→</button>
                         </div>
                     </div>
 
-                    <div class="gallery-slider__viewport" tabindex="0" aria-label="Слайдер. Для переключения используйте стрелки клавиатуры">
+                    <div class="gallery-slider__viewport" tabindex="0">
                         <div class="gallery-slider__track">
-                            <figure class="gallery-slide">
-                                <img src="1.1.jpeg" alt="Озеро отражает зелёные горы" loading="lazy">
-                                <figcaption>Тишина горного озера</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="2.jpeg" alt="Скалистые вершины высоких гор" loading="lazy">
-                                <figcaption>Там, где начинается высота</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="1.jpeg" alt="Чистое озеро у подножия гор" loading="lazy">
-                                <figcaption>Отдых у воды</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="1.2.jpeg" alt="Солнечный свет пробивается через лес" loading="lazy">
-                                <figcaption>Лесная тропа</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="1.3.jpeg" alt="Горы под звёздным небом" loading="lazy">
-                                <figcaption>Ночь под звёздами</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="3.jpeg" alt="Водопад падает среди скал" loading="lazy">
-                                <figcaption>Сила воды</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="1.4.jpeg" alt="Широкий природный пейзаж" loading="lazy">
-                                <figcaption>Простор без границ</figcaption>
-                            </figure>
-                            <figure class="gallery-slide">
-                                <img src="1.5.jpeg" alt="Зелёный лес в тёплом свете" loading="lazy">
-                                <figcaption>Дышать полной грудью</figcaption>
-                            </figure>
+                            <figure class="gallery-slide"><img src="1.1.jpeg" alt="Озеро" loading="lazy"><figcaption>Тишина горного озера</figcaption></figure>
+                            <figure class="gallery-slide"><img src="2.jpeg" alt="Вершины" loading="lazy"><figcaption>Там, где начинается высота</figcaption></figure>
+                            <figure class="gallery-slide"><img src="1.jpeg" alt="Отдых" loading="lazy"><figcaption>Отдых у воды</figcaption></figure>
+                            <figure class="gallery-slide"><img src="1.2.jpeg" alt="Лес" loading="lazy"><figcaption>Лесная тропа</figcaption></figure>
+                            <figure class="gallery-slide"><img src="1.3.jpeg" alt="Звезды" loading="lazy"><figcaption>Ночь под звёздами</figcaption></figure>
+                            <figure class="gallery-slide"><img src="3.jpeg" alt="Водопад" loading="lazy"><figcaption>Сила воды</figcaption></figure>
+                            <figure class="gallery-slide"><img src="1.4.jpeg" alt="Пейзаж" loading="lazy"><figcaption>Простор без границ</figcaption></figure>
+                            <figure class="gallery-slide"><img src="1.5.jpeg" alt="Деревья" loading="lazy"><figcaption>Дышать полной грудью</figcaption></figure>
                         </div>
                     </div>
 
@@ -229,7 +190,7 @@
             </div>
         </section>
 
-        <!-- Этапы участия в походе -->
+        <!-- Этапы -->
         <section class="section journey-section" id="journey">
             <div class="container journey-layout">
                 <div class="journey-copy">
@@ -240,32 +201,14 @@
                 </div>
 
                 <ol class="journey-steps">
-                    <li>
-                        <span class="journey-steps__number">01</span>
-                        <div>
-                            <h3>Оставь заявку</h3>
-                            <p>Напиши нам, куда хочется отправиться и когда тебе удобно.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="journey-steps__number">02</span>
-                        <div>
-                            <h3>Подготовься к пути</h3>
-                            <p>Пришлём список вещей, место встречи и детали маршрута.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <span class="journey-steps__number">03</span>
-                        <div>
-                            <h3>Наслаждайся моментом</h3>
-                            <p>Знакомься с командой, иди в своём темпе и собирай впечатления.</p>
-                        </div>
-                    </li>
+                    <li><span class="journey-steps__number">01</span><div><h3>Оставь заявку</h3><p>Напиши нам, куда хочется отправиться и когда тебе удобно.</p></div></li>
+                    <li><span class="journey-steps__number">02</span><div><h3>Подготовься к пути</h3><p>Пришлём список вещей, место встречи и детали маршрута.</p></div></li>
+                    <li><span class="journey-steps__number">03</span><div><h3>Наслаждайся моментом</h3><p>Знакомься с командой, иди в своём темпе и собирай впечатления.</p></div></li>
                 </ol>
             </div>
         </section>
 
-        <!-- Форма обратной связи -->
+        <!-- Форма -->
         <section class="section contact-section" id="contact">
             <div class="container contact-layout">
                 <div class="contact-copy">
@@ -274,7 +217,6 @@
                     <p>Расскажи, какой отдых тебе близок. Мы ответим на вопросы и поможем выбрать следующий путь.</p>
 
                     <div class="contact-note">
-                        <span class="contact-note__icon" aria-hidden="true">i</span>
                         <p><strong>Не знаешь, с чего начать?</strong><br>Это нормально — подберём первый поход вместе.</p>
                     </div>
                 </div>
@@ -283,34 +225,27 @@
                     <div class="form-row">
                         <div class="form-field">
                             <label for="name">Имя</label>
-                            <input id="name" name="name" type="text" autocomplete="name" placeholder="Как к тебе обращаться" required minlength="2" maxlength="80" data-validate="name">
+                            <input id="name" name="name" type="text" placeholder="Как к тебе обращаться" required data-validate="name">
                         </div>
                         <div class="form-field">
                             <label for="email">Email</label>
-                            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required data-validate="email">
+                            <input id="email" name="email" type="email" placeholder="name@example.com" required data-validate="email">
                         </div>
                     </div>
-
                     <div class="form-field">
                         <label for="phone">Телефон</label>
-                        <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (000) 00000" required maxlength="20" data-validate="phone">
+                        <input id="phone" name="phone" type="tel" placeholder="+7 (000) 00000" required data-validate="phone">
                     </div>
-
                     <div class="form-field">
                         <label for="message">Сообщение</label>
-                        <textarea id="message" name="message" rows="4" placeholder="Расскажи, какой поход ищешь..." required minlength="10" maxlength="1000" data-validate="message"></textarea>
+                        <textarea id="message" name="message" rows="4" placeholder="Расскажи, какой поход ищешь..." required data-validate="message"></textarea>
                     </div>
-
                     <div class="form-consent">
-                        <input id="consent" name="consent" type="checkbox" value="yes" required>
-                        <label for="consent">Я согласен(на) на обработку указанных данных для ответа на мой запрос.</label>
+                        <input id="consent" name="consent" type="checkbox" required>
+                        <label for="consent">Я согласен(на) на обработку данных.</label>
                     </div>
-
-                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-
-                    <button class="button button--primary form-submit" type="submit" disabled>
-                        Отправить сообщение
-                    </button>
+                    <p class="form-status" id="form-status"></p>
+                    <button class="button form-submit" type="submit" disabled>Отправить сообщение</button>
                 </form>
             </div>
         </section>
@@ -318,9 +253,8 @@
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <a class="brand brand--footer" href="#top" aria-label="Дикая Тропа — наверх">
-                <span class="brand__mark" aria-hidden="true">△</span>
-                <span class="brand__text">ДИКАЯ<span>ТРОПА</span></span>
+            <a class="brand brand--footer" href="#top">
+                <span class="brand__text">ДИКАЯ ТРОПА</span>
             </a>
             <p>Больше природы. Меньше спешки.</p>
             <a class="footer-top" href="#top">Наверх</a>
